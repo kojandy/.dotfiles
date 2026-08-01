@@ -1,27 +1,12 @@
 return {
   -- browse
   {'stevearc/oil.nvim', lazy = false, keys = {{'-', '<Cmd>Oil<CR>'}}, config = true},
-  {'folke/trouble.nvim', cmd = {'Trouble', 'TroubleToggle'},
+  {'folke/trouble.nvim', cmd = 'Trouble',
     keys = {
-      {'<Leader>sq', '<Cmd>TroubleToggle quickfix<CR>'},
-      {'<Leader>sl', '<Cmd>TroubleToggle loclist<CR>'},
+      {'<Leader>sq', '<Cmd>Trouble qflist toggle<CR>'},
+      {'<Leader>sl', '<Cmd>Trouble loclist toggle<CR>'},
     },
-    opts = {
-      icons = false,
-      padding = false,
-      cycle_results = false,
-      fold_open = '-',
-      fold_closed = '+',
-      indent_lines = false,
-      signs = {
-          error = 'ERROR',
-          warning = 'WARN',
-          hint = 'HINT',
-          information = 'INFO',
-          other = '-',
-      },
-      use_diagnostic_signs = false
-    },
+    opts = {},
   },
   {'folke/todo-comments.nvim', cmd = {'TodoTrouble', 'TodoTelescope'}, dependencies = {'nvim-lua/plenary.nvim'},
     keys = {

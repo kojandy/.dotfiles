@@ -35,7 +35,7 @@ return {
     end},
   },
   config = function()
-    vim.keymap.set('n', '<Leader>sd', '<Cmd>TroubleToggle document_diagnostics<CR>')
+    vim.keymap.set('n', '<Leader>sd', '<Cmd>Trouble diagnostics toggle filter.buf=0<CR>')
     vim.keymap.set('n', '[d', vim.diagnostic.goto_prev)
     vim.keymap.set('n', ']d', vim.diagnostic.goto_next)
     vim.keymap.set('n', '[e', function() vim.diagnostic.goto_prev {severity = "ERROR"} end)
@@ -48,7 +48,7 @@ return {
 
         local opts = {buffer = ev.buf}
         vim.keymap.set('n', 'gd', '<Cmd>Telescope lsp_definitions<CR>', opts)
-        vim.keymap.set('n', 'gr', '<Cmd>TroubleToggle lsp_references<CR>', opts)
+        vim.keymap.set('n', 'gr', '<Cmd>Trouble lsp_references toggle<CR>', opts)
         vim.keymap.set('n', 'gi', '<Cmd>Telescope lsp_implementations<CR>', opts)
         vim.keymap.set('n', 'gy', '<Cmd>Telescope lsp_type_definitions<CR>', opts)
 
