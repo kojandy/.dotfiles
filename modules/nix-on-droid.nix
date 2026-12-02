@@ -41,6 +41,9 @@
     };
 
     environment.motd = null;
+    environment.etc."resolv.conf".text = ''
+      nameserver 100.100.100.100
+    '';
     user.shell = "${pkgs.zsh}/bin/zsh";
     terminal.font = "${pkgs.iosevka}/share/fonts/truetype/Iosevka-Regular.ttf";
     terminal.colors = {
