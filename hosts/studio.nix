@@ -74,7 +74,6 @@
       "philips-hue-sync"
       "steam"
       "tailscale-app"
-      "tetrio"
       "utm"
       "waves-central"
     ];
