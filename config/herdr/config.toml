@@ -1,0 +1,22 @@
+onboarding = false
+
+[terminal]
+kitty_graphics = true
+
+[keys]
+previous_tab = "super+shift+["
+next_tab = "super+shift+]"
+switch_workspace = "ctrl+1..9"
+
+[ui]
+redraw_on_focus_gained = false
+prompt_new_tab_name = false
+hide_tab_bar_when_single_tab = true
+
+[ui.toast]
+delivery = "system"
+clipboard.enabled = false
+
+[experimental]
+pane_history = true
+switch_ascii_input_source_in_prefix = true
